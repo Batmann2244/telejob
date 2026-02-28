@@ -1,0 +1,30 @@
+# Environments
+venv/
+__pycache__/
+*.py[cod]
+
+# Data & Logs (Local only)
+*.log
+jobs.db
+data/
+memory/
+*.session
+*.session-journal
+sent_*.txt
+my_resume_text.txt
+
+# Secrets (NEVER COMMIT THESE)
+.env
+telegram_config.json
+client_secret.json
+token.json
+
+# OpenClaw Agent Context (Optional: keep if you want to version your agent persona)
+AGENTS.md
+HEARTBEAT.md
+IDENTITY.md
+ME.md
+SOUL.md
+TOOLS.md
+USER.md
+.openclaw/
