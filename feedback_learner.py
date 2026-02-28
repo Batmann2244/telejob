@@ -1,10 +1,9 @@
 import pandas as pd
 import os
-import sqlite3
 import csv
 from datetime import datetime
 
-DATA_DIR = "/home/ubuntu/.openclaw/workspace/data"
+DATA_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
 TRAINING_FILE = os.path.join(DATA_DIR, "training_data.csv")
 
 # Ensure CSV exists with headers

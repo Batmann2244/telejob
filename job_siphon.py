@@ -14,7 +14,6 @@ import re
 import asyncio
 import os
 import logging
-import time
 from datetime import datetime, timezone, timedelta
 import google.generativeai as genai
 import sys
@@ -25,12 +24,11 @@ load_dotenv()
 
 sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 
-import shared_db
 from shared_db import (
     is_duplicate, mark_as_seen, update_status,
     enqueue_later, pop_due_later,
     get_funnel_stats, get_source_quality, get_applied_jobs, get_followup_due,
-    log_health, is_pipeline_dead,
+    log_health,
 )
 
 try:

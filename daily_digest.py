@@ -2,11 +2,11 @@ import os
 import csv
 import logging
 import asyncio
-from datetime import datetime, timedelta
+from datetime import datetime
 from telethon import TelegramClient
 
 # --- CONFIGURATION ---
-DATA_DIR = "/home/ubuntu/.openclaw/workspace/data"
+DATA_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
 TRAINING_FILE = os.path.join(DATA_DIR, "training_data.csv")
 CONFIG_FILE = 'telegram_config.json'
 REPORT_TIME = "20:00"  # 8 PM IST? Adjust as needed.

@@ -13,7 +13,6 @@ import os
 import sys
 import json
 import asyncio
-import logging
 from collections import Counter
 from dotenv import load_dotenv
 
