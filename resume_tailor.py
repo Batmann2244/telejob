@@ -1,7 +1,5 @@
 import os
 import google.generativeai as genai
-from PyPDF2 import PdfReader
-from docx import Document
 import logging
 
 # Set up logging
